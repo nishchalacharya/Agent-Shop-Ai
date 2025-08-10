@@ -1,0 +1,6 @@
+# requirements.txt (all free libraries)
+beautifulsoup4
+requests
+pytest
+nltk
+python-dotenv
